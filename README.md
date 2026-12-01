@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=5B8DEF&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=50&amp;lines=Backend+and+full-stack+developer;C%2C+Python+and+JavaScript;Linux+and+systems+enthusiast;Web3+and+AI+hackathon+builder" alt="Backend and full-stack developer">
 
-Final-year CSE student in Chennai · Open to software engineer and full-stack internships
+Final-year CSE student in Chennai 
 
 <a href="https://kevin-portfolio-taupe.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/kevin-cruz-32a8642ba"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge" alt="LinkedIn"></a>
